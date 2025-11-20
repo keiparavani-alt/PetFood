@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PawFoods – Pet Food Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR (BOOTSTRAP) ========== -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 logo" href="#hero">
+        <span class="fs-3">🐾</span>
+        <span>PawFoods</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#shop">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 d-flex align-items-center mt-2 mt-lg-0">
+            <button
+  class="btn btn-outline-secondary btn-sm me-2"
+  data-bs-toggle="modal"
+  data-bs-target="#signInModal">Sign in</button>
+
+            <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+              🛒
+              <span class="cart-badge" id="cartCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <main>
+    <section class="py-5" id="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="hero-text">
+              <h1>Healthy food for <span>happy paws</span></h1>
+              <p>
+                Premium, vet-approved recipes for dogs and cats. Fresh, balanced and
+                delivered right to your door.
+              </p>
+
+              <div class="hero-badges mb-3">
+                <span class="hero-badge">💚 Grain-free options</span>
+                <span class="hero-badge">👩‍⚕️ Recommended by vets</span>
+                <span class="hero-badge">🚚 Free delivery over 30€</span>
+              </div>
+
+              <div class="hero-cta">
+                <button class="btn-primary-cta" id="shopNowBtn">Shop now</button>
+                <button class="btn-ghost" id="learnMoreBtn">Learn more <span>➜</span></button>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/230785/pexels-photo-230785.jpeg"
+                alt="Happy dog and cat enjoying healthy pet food"
+                class="img-fluid hero-main-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SHOP SECTION ========== -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="shop-header d-flex flex-wrap justify-content-between align-items-end mb-3 gap-2">
+          <div>
+            <h2>Shop pet food</h2>
+            <p class="text-muted mb-0">Choose by pet type and add favorites to your cart.</p>
+          </div>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="dog">Dog</button>
+            <button class="filter-btn" data-filter="cat">Cat</button>
+            <button class="filter-btn" data-filter="other">Small Pets</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Products rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT / CONTACT SECTION ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2>Why choose PawFoods?</h2>
+            <p>
+              We work with veterinarians and nutritionists to design recipes that
+              support your pet's long-term health.
+            </p>
+            <p>
+              Every bag is made in small batches, using traceable ingredients and
+              no artificial colors or preservatives.
+            </p>
+            <ul class="about-list">
+              <li>Transparent ingredient list and guaranteed analysis</li>
+              <li>Age-specific formulas (puppy, adult, senior)</li>
+              <li>Options for sensitive stomach and allergies</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="about-card" id="contact">
+              <h3>Visit our store</h3>
+              <p><strong>Address:</strong> Bulevardi Zogu I Pare, Tirane, Albania</p>
+              <p><strong>Phone:</strong> +355 69 35 51 971</p>
+              <p><strong>Email:</strong> hello@pawfoods.shop</p>
+              <p class="mt-3 mb-0">
+                Open Monday–Saturday: 9:00–19:00<br />
+                Free local delivery available.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-3 text-center text-muted small">
+    © <span class="fw-semibold text-primary">PawFoods</span> 2025 · Made with love for pets 🐾
+  </footer>
+
+  <!-- ========== CART MODAL (CUSTOM, NOT BOOTSTRAP MODAL) ========== -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true">
+      <div class="cart-header d-flex justify-content-between align-items-center">
+        <div>
+          <div class="cart-title">Your cart</div>
+          <div class="text-muted small">Healthy choices for your best friend</div>
+        </div>
+        <button class="cart-close" id="cartCloseBtn">✕</button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items rendered by JavaScript -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-row">
+          <span>Items</span>
+          <span id="cartItemsCount">0</span>
+        </div>
+        <div class="cart-row">
+          <span class="cart-total-label">Total</span>
+          <span class="cart-total" id="cartTotal">€0.00</span>
+        </div>
+        <div class="cart-actions">
+          <button class="btn-clear" id="clearCartBtn">Clear</button>
+          <button class="btn-checkout" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+    <!-- Sign In Modal -->
+  <div
+    class="modal fade"
+    id="signInModal"
+    tabindex="-1"
+    aria-labelledby="signInModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form id="signInForm">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="signInModalLabel">Sign in</h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="emailInput" class="form-label">Email address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="emailInput"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="passwordInput" class="form-label">Password</label>
+              <input
+                type="password"
+                class="form-control"
+                id="passwordInput"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-outline-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancel
+            </button>
+            <button type="submit" class="btn btn-primary">
+              Sign in
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
